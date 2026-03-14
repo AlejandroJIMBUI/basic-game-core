@@ -2,7 +2,7 @@
 #include <iostream>
 #include "lib/console_utils.h"
 
-int main() 
+int  main() 
 {
     while (true)
     {
